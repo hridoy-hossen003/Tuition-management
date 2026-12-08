@@ -1,0 +1,45 @@
+enum role {
+    GUARDIAN
+    TUTOR
+    ADMIN
+}
+
+enum Gender {
+  MALE
+  FEMALE
+}
+
+enum TutorPreference {
+  MALE
+  FEMALE
+  ANY
+}
+
+enum TuitionType {
+  HOME
+  ONLINE
+  GROUP
+  PACKAGE
+  SHADOW
+}
+
+enum JobStatus {
+  PENDING
+  LIVE
+  APPOINTED
+  CONFIRMED
+  CANCELLED
+}
+
+enum TestimonialType {
+  GUARDIAN
+  TUTOR
+}
+
+enum ApplicationStatus {
+  APPLIED
+  SHORTLISTED
+  APPOINTED
+  CONFIRMED
+  CANCELLED
+}

@@ -1,0 +1,18 @@
+model Job {
+    id              Int             @id @default(autoincrement())
+    guardianId      Int
+    categoryId      Int
+    title           String
+    tuitionType     TuitionType
+    salary          Int
+    location        String
+    subjects        String
+    tutorPreference TutorPreference
+    daysPerWeek     Int
+    status          JobStatus       @default(PENDING)
+    createdAt       DateTime        @default(now())
+    category        Category        @relation(fields: [categoryId], references: [id])
+     guardian         User @relation("GuardianJobs" , fields: [guardianId] , references: [id])
+    application Application[]
+
+}

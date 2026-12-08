@@ -1,0 +1,11 @@
+model Application {
+  id        Int    @id @default(autoincrement())
+  jobId     Int
+  tutorId   Int
+  status ApplicationStatus @default(APPLIED)
+   createdAt DateTime          @default(now())
+   job       Job               @relation(fields: [jobId], references: [id])
+  tutor     User              @relation("TutorApplications", fields: [tutorId], references: [id])
+    @@unique([jobId, tutorId])
+
+}
