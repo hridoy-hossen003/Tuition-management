@@ -1,0 +1,6 @@
+@plugin "daisyui";
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0575c3;
+}

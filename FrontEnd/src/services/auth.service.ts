@@ -13,7 +13,7 @@ interface AuthResponse {
   user: AuthUser;
 }
 
-export const signUp = async (userData: {
+interface IuserData {
   name: string;
   gender: string;
   phone: string;
@@ -22,20 +22,25 @@ export const signUp = async (userData: {
   city: string;
   location: string;
   role: "GUARDIAN" | "TUTOR";
-}) => {
+}
+
+
+export const signUp = async (userData: IuserData) => {
   const Response = await api.post<ApiResponse<AuthResponse>>(
-    "/auth/signin",
+    "/auth/register",
     userData,
   );
   return Response.data;
 };
 
-export const signIn = async (credentials: {
+interface IuserCredentials {
     email: string,
     password : string
-}) => {
+}
+
+export const signIn = async (credentials:IuserCredentials ) => {
     const res = await api.post<ApiResponse<AuthResponse>>(
-        "/auth/signup",
+        "/auth/signIn",
         credentials
     );
     return res.data
