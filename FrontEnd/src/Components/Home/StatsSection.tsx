@@ -1,6 +1,6 @@
 import { BriefcaseBusiness, FileText, GraduationCap, Users } from "lucide-react";
-import { useApi } from "../hooks/useApi";
-import { getStats } from "../services/home.service";
+import { useApi } from "../../hooks/useApi";
+import { getStats } from "../../services/home.service";
 
 
 const StatsSection = () => {

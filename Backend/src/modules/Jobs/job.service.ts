@@ -140,9 +140,23 @@ const applyForJobsDB = async (jobId: number, tutorId: number) => {
 
 };
 
+const getJobLocationsDB = async () => {
+  const groups = await prisma.job.groupBy({
+    by: ["location"],
+    where: { status: "LIVE" },
+    _count: { _all: true },
+  });
+
+  return groups
+    .map((group) => ({ location: group.location, count: group._count._all }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 12);
+};
+
 export const jobService = {
   createJobsDB,
   applyForJobsDB,
+  getJobLocationsDB, 
   getAllJobsDB,
 };
 

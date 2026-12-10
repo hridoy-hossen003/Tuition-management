@@ -67,10 +67,30 @@ const applyForJob = async (req: Request, res: Response) => {
   }
 };
 
+const getJobLocations = async (req: Request, res: Response) => {
+  try {
+    const data = await jobService.getJobLocationsDB();
+
+    res.status(httpStatus.OK).json({
+      success: true,
+      statusCode: httpStatus.OK,
+      message: "Job locations retrieved successfully !!",
+      data,
+    });
+  } catch (error: any) {
+    res.status(httpStatus.INTERNAL_SERVER_ERROR).json({
+      success: false,
+      statusCode: httpStatus.INTERNAL_SERVER_ERROR,
+      message: error.message,
+    });
+  }
+};
+
 
 
 export const jobController = {
-    createJobs,
-    getAllJobs,
-    applyForJob
-}
+  createJobs,
+  getAllJobs,
+  applyForJob,
+  getJobLocations,
+};

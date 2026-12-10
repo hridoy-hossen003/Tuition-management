@@ -1,6 +1,6 @@
 import { Quote } from "lucide-react";
-import { useApi } from "../hooks/useApi";
-import { getTestimonials } from "../services/home.service";
+import { useApi } from "../../hooks/useApi";
+import { getTestimonials } from "../../services/home.service";
 
 
 interface Props {

@@ -12,6 +12,11 @@ export interface Category {
   image: string | null;
 }
 
+export interface JobLocation {
+  location: string;
+  count: number;
+}
+
 export interface Testimonial {
   id: number;
   name: string;

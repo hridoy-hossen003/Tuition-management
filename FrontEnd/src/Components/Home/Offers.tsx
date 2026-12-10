@@ -1,6 +1,6 @@
 import { Tag } from "lucide-react";
-import { useApi } from "../hooks/useApi";
-import { getOffers } from "../services/home.service";
+import { useApi } from "../../hooks/useApi";
+import { getOffers } from "../../services/home.service";
 
 
 const Offers = () => {

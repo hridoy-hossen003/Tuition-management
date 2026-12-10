@@ -1,10 +1,11 @@
-import Categories from "../../Components/Categories";
-import Hero from "../../Components/Hero";
-import HowItWorks from "../../Components/HowItWorks";
-import Offers from "../../Components/Offers";
-import StatsSection from "../../Components/StatsSection";
-import Testimonials from "../../Components/Testimonials";
-import TuitionTypes from "../../Components/TuitionTypes";
+import Categories from "../../Components/Home/Categories";
+import Hero from "../../Components/Home/Hero";
+import HowItWorks from "../../Components/Home/HowItWorks";
+import Offers from "../../Components/Home/Offers";
+import StatsAndLiveJobs from "../../Components/Home/StatsAndLiveJobs";
+
+import Testimonials from "../../Components/Home/Testimonials";
+import TuitionTypes from "../../Components/Home/TuitionTypes";
 
 
 const guardianSteps = [
@@ -23,7 +24,7 @@ export const Home = () => {
   return (
     <>
       <Hero />
-      <StatsSection />
+      <StatsAndLiveJobs />
       <TuitionTypes />
       <HowItWorks
         title="How does it work for guardians/students?"
